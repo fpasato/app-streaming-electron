@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serivia Streaming</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar Esquerda -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="ph-fill ph-monitor-play"></i>
+                <span>serivia</span>
+            </div>
+            
+            <nav class="main-nav">
+                <a href="#" class="nav-item active"><i class="ph ph-house"></i> Home</a>
+                <a href="#" class="nav-item"><i class="ph ph-heart"></i> Favorites</a>
+                <a href="#" class="nav-item"><i class="ph ph-calendar-blank"></i> Coming soon</a>
+                <a href="#" class="nav-item"><i class="ph ph-trend-up"></i> Trending</a>
+            </nav>
+
+            <nav class="system-nav">
+                <a href="#" class="nav-item"><i class="ph ph-gear"></i> Settings</a>
+                <a href="#" class="nav-item"><i class="ph ph-chat-circle-question"></i> Support</a>
+            </nav>
+
+            <div class="continue-watching">
+                <div class="section-title">
+                    <i class="ph ph-monitor-play"></i>
+                    <span>Continue Watching</span>
+                </div>
+                <div class="cw-cards" id="cw-container">
+                    <!-- Cards inseridos via JS -->
+                </div>
+            </div>
+        </aside>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+            <!-- Topbar -->
+            <header class="topbar">
+                <div class="category-dropdown">
+                    Movies <i class="ph ph-caret-down"></i>
+                </div>
+                <div class="search-bar">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Movies, series, shows...">
+                    <i class="ph ph-sliders-horizontal"></i>
+                </div>
+                <div class="user-actions">
+                    <button class="icon-btn"><i class="ph ph-bell"></i></button>
+                    <div class="user-profile">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="User">
+                        <div class="user-info">
+                            <span class="name">Yuki R.</span>
+                            <span class="plan">Premium <i class="ph ph-caret-down"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Área Rolável -->
+            <div class="scrollable-area">
+                <!-- Hero Section -->
+                <section class="hero" id="hero-section">
+                    <!-- Conteúdo inserido via JS -->
+                </section>
+
+                <!-- Filtros -->
+                <section class="filters">
+                    <div class="filter-list" id="filter-container">
+                        <!-- Filtros inseridos via JS -->
+                    </div>
+                    <div class="filter-nav">
+                        <button class="icon-btn nav-btn"><i class="ph ph-caret-left"></i></button>
+                        <button class="icon-btn nav-btn"><i class="ph ph-caret-right"></i></button>
+                    </div>
+                </section>
+
+                <!-- Grid de Filmes -->
+                <section class="movie-grid" id="movie-grid">
+                    <!-- Filmes inseridos via JS -->
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
