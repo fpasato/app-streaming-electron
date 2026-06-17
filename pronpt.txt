@@ -1,0 +1,2 @@
+[main.js](file;file:///c%3A/Users/fernando.pasato/Documents/uc12/app-streaming-electron/main.js) Você é um designer UI/UX export e desenvolver full stack.Irei fornecer algumas imagens de referência/inspiração para seguir. O seu trabalho é analisar essas imagens profundamente e criar o planejamento de um aplicativo desktop utilizando tecnologias HTML, CSS e JAVASCRIPT.
+Antes de ir para o código, devemos ter um plano de ação bem definido.[image.png](file;file:///c%3A/Users/fernando.pasato/Documents/uc12/app-streaming-electron/app-inspiracao/image.png) 
